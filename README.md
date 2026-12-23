@@ -6,7 +6,13 @@ A seller needs a Plandalf account. Free for your first $2k in sales. Visitor bro
 
 ## Install
 
-In your Alchemy CMS app, download [alchemy-plandalf-1.0.0.gem](https://github.com/plandalf/alchemy-plandalf/releases/download/v1.0.0/alchemy-plandalf-1.0.0.gem). Place it in vendor/cache, add `gem "alchemy-plandalf", "1.0.0"` to Gemfile and run:
+In your Alchemy CMS app, add this line to Gemfile:
+
+```ruby
+gem "alchemy-plandalf", github: "plandalf/alchemy-plandalf", tag: "v1.0.0"
+```
+
+Then run:
 
 ```sh
 bundle install
@@ -27,7 +33,7 @@ The extension adds checkout sources to an existing Rails content security policy
 
 ## Removal
 
-Remove the gem from Gemfile and vendor/cache, run bundle install, restart Rails, clear the application's page cache and purge cached HTML at any proxy. You may also remove config/initializers/alchemy_plandalf.rb and the guarded layout call. Delete placed elements before removal if you want to discard their stored values.
+Remove the gem from Gemfile, run bundle install, restart Rails, clear the application's page cache and purge cached HTML at any proxy. You may also remove config/initializers/alchemy_plandalf.rb and the guarded layout call. Delete placed elements before removal if you want to discard their stored values.
 
 Setup guide with screenshots: https://plandalf.com/docs/websites/alchemy-cms
 
