@@ -1,0 +1,12 @@
+en:
+  alchemy:
+    element_names:
+      plandalf_buy: Plandalf Buy button
+      plandalf_inline: Plandalf inline Checkout
+      plandalf_timer: Plandalf Deadline timer
+    ingredient_roles:
+      plandalf_buy:
+        checkout_link: Checkout link
+        css_class: CSS class
+      plandalf_inline:
+        checkout_link: Checkout link
